@@ -9,7 +9,7 @@ body {
         .navBar{
             width: 100%;
             display: flex;
-            background-color: palevioletred;
+            background-color: $primary;
             justify-content: space-around;
 
 
@@ -40,7 +40,7 @@ body {
 
                 h4{
                     color: rgb(255, 255, 255);
-                    -webkit-text-stroke: 2px palevioletred;
+                    -webkit-text-stroke: 2px $primary;
                     padding: 10px;
                 }
             }

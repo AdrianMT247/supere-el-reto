@@ -7,7 +7,7 @@
 body header .navBar {
   width: 100%;
   display: flex;
-  background-color: palevioletred;
+  background-color: #d87093;
   justify-content: space-around;
 }
 body header .navBar a {
@@ -34,7 +34,7 @@ body main .cards .cards__body img {
 }
 body main .cards .cards__body h4 {
   color: rgb(255, 255, 255);
-  -webkit-text-stroke: 2px palevioletred;
+  -webkit-text-stroke: 2px #d87093;
   padding: 10px;
 }
 
