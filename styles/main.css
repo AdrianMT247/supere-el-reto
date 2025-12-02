@@ -1,1 +1,29 @@
-/*# sourceMappingURL=main.css.map */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body header .navBar {
+  width: 100%;
+  display: flex;
+  background-color: palevioletred;
+  justify-content: space-around;
+}
+body header .navBar a {
+  text-decoration: none;
+  color: #ffffff;
+  padding: 20px 0px;
+}
+body main {
+  margin: 20px 0px;
+}
+body main .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 0px 25px;
+}
+body main .cards div {
+  background-color: aqua;
+}/*# sourceMappingURL=main.css.map */
