@@ -7,44 +7,206 @@
 
     <link rel="stylesheet" href="styles/main.css">
 
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
 
 </head>
 
 <body>
     <header>
         <nav class="navBar">
-            <a href="">Inicio</a>
-            <a href="">Nosotros</a>
-            <a href="">Más</a>
+            <a class="navBar__Buttons" href="">Inicio</a>
+            <a class="navBar__Buttons" href="">Nosotros</a>
+            <a class="navBar__Buttons" href="">Más</a>
         </nav>
     </header>
     
     <main>
         <section class="cards">
-            <div>
+            <div class="cards__body">
                 <img src="img/produto1.jpg" alt="">
                 <h4>Gorro Navideño</h4>
+                <!-- Button trigger modal -->
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                    Ver Más
+                </button>
+
+                <!-- Modal -->
+                <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                            <h1 class="modal-title fs-5" id="exampleModalLabel">GORRO NAVIDEÑO</h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                    <div class="modal-body">
+                        <p>Precio: $129 MXN</p>
+                        <p>Stock: 25 piezas</p>
+                        <p>Descripción: Gorro navideño clásico con pompón suave, hecho de tela afelpada y cómoda. Ideal para fiestas, posadas y fotos familiares.</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <button type="button" class="btn btn-primary">Agregar producto</button>
+                    </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div>
+
+            <div class="cards__body">
                 <img src="img/produto2.jpg" alt="">
-                <h4>Gorro Navideño</h4>
+                <h4>Sueter Navideño</h4>
+
+                <!-- Button trigger modal -->
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+                    Ver Más
+                </button>
+
+                <!-- Modal -->
+                <div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                            <h1 class="modal-title fs-5" id="exampleModalLabel">SUETER NAVIDEÑO</h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                    <div class="modal-body">
+                        <p>Precio: $399 MXN</p>
+                        <p>Stock: 18 piezas</p>
+                        <p>Descripción: Suéter navideño con diseño festivo y tejido suave. Perfecto para clima frío y reuniones de temporada. Disponible en varias tallas.</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <button type="button" class="btn btn-primary">Agregar producto</button>
+                    </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div>
+
+            <div class="cards__body">
                 <img src="img/produto3.jpg" alt="">
-                <h4>Gorro Navideño</h4>
+                <h4>Jeans</h4>
+
+                <!-- Button trigger modal -->
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal2">
+                    Ver Más
+                </button>
+
+                <!-- Modal -->
+                <div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                            <h1 class="modal-title fs-5" id="exampleModalLabel">JEANS</h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                    <div class="modal-body">
+                        <p>Precio: $549 MXN</p>
+                        <p>Stock: 32 piezas</p>
+                        <p>Descripción: Jeans de mezclilla resistente, corte recto y cómodo. Versátiles para uso diario y combinables con cualquier outfit casual.</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <button type="button" class="btn btn-primary">Agregar producto</button>
+                    </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div>
+
+            <div class="cards__body">
                 <img src="img/produto4.jpg" alt="">
-                <h4>Gorro Navideño</h4>
+                <h4>Camisa tipo polo</h4>
+
+                <!-- Button trigger modal -->
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal2">
+                    Ver Más
+                </button>
+
+                <!-- Modal -->
+                <div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                            <h1 class="modal-title fs-5" id="exampleModalLabel">CAMISA TIPO POLO</h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                    <div class="modal-body">
+                        <p>Precio: $249 MXN</p>
+                        <p>Stock: 15 piezas</p>
+                        <p>Descripción: Polo de algodón ligero y cómodo, con cuello clásico y botones frontales. Perfecta para eventos casuales o vestir semiformal.</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <button type="button" class="btn btn-primary">Agregar producto</button>
+                    </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div>
+
+            <div class="cards__body">
                 <img src="img/produto5.jpg" alt="">
-                <h4>Gorro Navideño</h4>
+                <h4>Sudadera deportiva</h4>
+
+                <!-- Button trigger modal -->
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal3">
+                    Ver Más
+                </button>
+
+                <!-- Modal -->
+                <div class="modal fade" id="exampleModal3" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                            <h1 class="modal-title fs-5" id="exampleModalLabel">SUDADERA DEPORTIVA</h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                    <div class="modal-body">
+                        <p>Precio: $299 MXN</p>
+                        <p>Stock: 20 piezas</p>
+                        <p>Descripción: Sudadera deportiva ligera y transpirable, perfecta para entrenar o usar casualmente. Cuenta con cierre y bolsillos laterales.</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <button type="button" class="btn btn-primary">Agregar producto</button>
+                    </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div>
+            
+            <div class="cards__body">
                 <img src="img/produto6.jpg" alt="">
-                <h4>Gorro Navideño</h4>
+                <h4>Calcetines</h4>
+
+                <!-- Button trigger modal -->
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal4">
+                    Ver Más
+                </button>
+
+                <!-- Modal -->
+                <div class="modal fade" id="exampleModal4" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                            <h1 class="modal-title fs-5" id="exampleModalLabel">CALCETINES</h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                    <div class="modal-body">
+                        <p>Precio: $59 MXN (par)</p>
+                        <p>Stock: 50 pares</p>
+                        <p>Descripción: Calcetines suaves y elásticos, ideales para uso diario. Disponibles en colores básicos y buena durabilidad.</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <button type="button" class="btn btn-primary">Agregar producto</button>
+                    </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
     </main>

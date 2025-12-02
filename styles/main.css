@@ -24,14 +24,28 @@ body main .cards {
   gap: 20px;
   padding: 0px 25px;
 }
-body main .cards div {
+body main .cards .cards__body {
   border-radius: 15px;
-  box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.3);
+  box-shadow: 0 4px 10px 0 #313131;
 }
-body main .cards div img {
+body main .cards .cards__body img {
   border-radius: 15px;
   width: 100%;
 }
-body main .cards div h4 {
+body main .cards .cards__body h4 {
+  color: rgb(255, 255, 255);
+  -webkit-text-stroke: 2px palevioletred;
   padding: 10px;
+}
+
+.cards .cards__body .btn-primary {
+  width: 100%;
+  --bs-btn-bg: #d87093;
+  --bs-btn-border-color: #800f35;
+}
+
+header .navBar .navBar__Buttons:hover {
+  background-color: #ffffff;
+  padding: 20px 0px;
+  color: #d87093;
 }/*# sourceMappingURL=main.css.map */

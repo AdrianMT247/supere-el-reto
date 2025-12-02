@@ -29,9 +29,9 @@ body {
             gap: 20px;
             padding: 0px 25px;
 
-            div{
+            .cards__body{
                 border-radius: 15px;
-                box-shadow: 0 4px 10px 0 rgba(0,0,0,0.3);
+                box-shadow: 0 4px 10px 0 #313131;
 
                 img{
                     border-radius: 15px;
@@ -39,6 +39,8 @@ body {
                 }
 
                 h4{
+                    color: rgb(255, 255, 255);
+                    -webkit-text-stroke: 2px palevioletred;
                     padding: 10px;
                 }
             }

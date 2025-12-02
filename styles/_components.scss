@@ -1,0 +1,20 @@
+.cards{
+    .cards__body{
+        .btn-primary {
+        width: 100%;
+        --bs-btn-bg: #d87093;
+        --bs-btn-border-color: #800f35;
+        }
+    }
+}
+
+header{
+    .navBar{
+        .navBar__Buttons:hover{
+            background-color: #ffffff;
+            padding: 20px 0px;
+            color: #d87093;
+
+        }
+    }
+}
