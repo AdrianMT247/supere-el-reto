@@ -30,7 +30,17 @@ body {
             padding: 0px 25px;
 
             div{
-                background-color: aqua;
+                border-radius: 15px;
+                box-shadow: 0 4px 10px 0 rgba(0,0,0,0.3);
+
+                img{
+                    border-radius: 15px;
+                    width: 100%;
+                }
+
+                h4{
+                    padding: 10px;
+                }
             }
         }
     }
